@@ -39,6 +39,7 @@ py -m http.server 8000
 ```
 
 Then visit `http://localhost:8000` in Chrome. Stop the server with `Ctrl+C`.
+https://ameerqasim615.github.io/CyberShield/
 
 ## Manual checks
 
