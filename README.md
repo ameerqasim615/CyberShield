@@ -8,6 +8,7 @@ The project is built using HTML5 and CSS3 without JavaScript frameworks, externa
 
 - **Live Demo:** https://ameerqasim615.github.io/CyberShield/
 - **GitHub Repository:** https://github.com/ameerqasim615/CyberShield
+- **Netlify:** https://cyber-shieldproject.netlify.app/
 
 ## Project Structure
 
