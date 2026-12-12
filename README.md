@@ -1,8 +1,15 @@
 # CyberShield
 
-CyberShield is a responsive, static cybersecurity SaaS landing-page demo for the Phase 1 assignment, “CSS Architecture and Design Tokens.” It uses HTML5 and CSS only; there are no JavaScript frameworks, external fonts, or runtime dependencies.
+CyberShield is a responsive, static cybersecurity SaaS landing-page project developed for the Phase 1 assignment, **CSS Architecture and Design Tokens**.
 
-## Project files
+The project is built using HTML5 and CSS3 without JavaScript frameworks, external fonts, or runtime dependencies. It demonstrates modern CSS architecture, reusable design tokens, responsive layouts, accessibility practices, and performance optimization.
+
+## Live Website
+
+- **Live Demo:** https://ameerqasim615.github.io/CyberShield/
+- **GitHub Repository:** https://github.com/ameerqasim615/CyberShield
+
+## Project Structure
 
 ```text
 Cyber_Security_SaaS_project/
@@ -13,78 +20,163 @@ Cyber_Security_SaaS_project/
 └── README.md
 ```
 
-## Implemented
+## Technologies Used
 
-- Shared CSS custom properties for the brand palette, typography, fluid type scale, spacing, containers, radii, shadows, transitions, animation timing, and z-index layers.
-- Responsive layouts using Grid, Flexbox, `clamp()`, and `minmax()`.
-- A checkbox-based mobile navigation with a CSS transition and a keyboard-operable toggle.
-- Native HTML testimonial popovers, accessible labels, visible focus styles, skip links, reduced-motion support, and print rules.
-- Short load-in motion and compositor-friendly transform/opacity effects; reduced-motion preferences disable non-essential movement.
-- Mobile performance tuning: shorter entrance animations, finite decorative motion, and no sticky-header backdrop blur on narrow screens.
-- Section links and pricing actions that navigate to their matching sections or the signup page.
-- Local inline SVG icons and data-URI favicons; the project does not request external assets.
+- HTML5
+- CSS3
+- CSS Custom Properties
+- CSS Grid
+- Flexbox
+- Responsive Web Design
+- CSS Animations
+- Git and GitHub
+- GitHub Pages
+- Chrome DevTools
 
-## Authentication and sample content
+## Implemented Features
 
-The login and signup pages are UI demonstrations only. No authentication service or secure backend is connected, so the submit buttons remain disabled. The forms use native input types and required-field validation attributes, but do not submit or store credentials.
+- Reusable CSS custom property tokens for colors, typography, spacing, containers, shadows, radii, transitions, and z-index layers.
+- Fluid typography using `clamp()`.
+- Responsive layouts using CSS Grid, Flexbox, and `minmax()`.
+- CSS-only mobile navigation using the checkbox hack.
+- Smooth scrolling and load-in animations.
+- Keyboard-accessible navigation and visible focus indicators.
+- Skip links and accessible HTML labels.
+- Reduced-motion support using `prefers-reduced-motion`.
+- Print stylesheet for print-friendly layouts.
+- Responsive pricing cards, dashboard sections, testimonials, and FAQs.
+- Local inline SVG icons and data-URI favicons.
+- Mobile performance optimizations.
 
-Pricing, dashboard values, and customer reviews are illustrative. No social profiles are connected.
+## Authentication and Sample Content
 
-## Run locally
+The login and signup pages are UI demonstrations only. No authentication service or secure backend is connected, and the submit buttons remain disabled.
 
-Open a terminal in this folder and start a static server:
+Pricing, dashboard statistics, and customer testimonials are illustrative sample content. No real customer accounts or social profiles are connected.
+
+## Run Locally
+
+Open a terminal in the project folder and run:
 
 ```powershell
 py -m http.server 8000
 ```
 
+<<<<<<< HEAD
 Then visit `http://localhost:8000` in Chrome. Stop the server with `Ctrl+C`.
 https://ameerqasim615.github.io/CyberShield/
+=======
+Then open the following address in Chrome:
+>>>>>>> b1f0487 (Update README with testing and deployment details)
 
-## Manual checks
+`http://localhost:8000`
 
-- Resize Chrome to **320, 375, 430, 600, 768, 900, 1024, 1366, and 1920 px** and check for clipped content or horizontal scrolling.
-- Use `Tab`, `Shift+Tab`, `Enter`, and `Space` to inspect focus indicators, the mobile menu toggle, FAQ disclosures, review popovers, and links.
-- In Chrome DevTools, open **Rendering** and emulate `prefers-reduced-motion: reduce`; verify that non-essential motion stops.
-- Open **Print** (`Ctrl+P`) and check legibility, section breaks, the dashboard table, FAQ answers, and review text.
-- Try the login and signup fields with empty values and malformed email addresses. The pages are demos; the disabled submit actions do not authenticate.
+Stop the local server using `Ctrl + C`.
 
-## Verification performed
+## Responsive Testing
 
-- Chrome viewport checks at all nine requested widths found no document-level horizontal overflow on the landing, login, or signup pages. The pricing grid uses four columns at desktop widths and two columns below the desktop breakpoint.
-- After mobile motion tuning, the landing page was rechecked at all nine widths; the CSS-only menu still opened and closed by keyboard, and reduced-motion preferences disabled animations.
-- The mobile checkbox menu opened and closed with the keyboard `Space` key; its focus indicator and reduced-motion behavior were checked.
-- Landing-page section targets, unique IDs, link names, form labels, and ARIA ID references passed browser smoke checks. Testimonial popovers opened, closed, and replaced one another as expected.
-- Chrome print emulation hid navigation and the back-to-top control, showed review text, and switched to a readable light palette. Native email/required-field validation was also checked.
-- These are manual/browser smoke checks, not a formal WCAG conformance audit. Screen-reader testing and Lighthouse scoring have not been performed.
+The website was manually checked at the following viewport widths:
 
-## Lighthouse
+- 320px
+- 375px
+- 430px
+- 600px
+- 768px
+- 900px
+- 1024px
+- 1366px
+- 1920px
 
-No Lighthouse scores are claimed in this project. To collect actual results in Chrome:
+The landing, login, and signup pages were checked for horizontal overflow, clipped content, and responsive layout behavior.
 
-1. Serve the project locally using the command above.
-2. Open `http://localhost:8000` in Chrome and open DevTools.
-3. Select **Lighthouse**, choose Mobile or Desktop, and run Accessibility, Best Practices, Performance, and SEO audits.
-4. Repeat for `/login.html` and `/signup.html` if those pages are part of the submission.
-5. Save the generated reports and record the date, device mode, scores, and any remaining audit findings in the assignment report.
+## Accessibility Testing
 
-## Submission checklist
+Manual accessibility checks were completed, including:
 
-### PDF report (4–5 pages)
+- Keyboard navigation using Tab and Shift + Tab.
+- Interactive controls using Enter and Space.
+- Visible keyboard focus indicators.
+- Mobile navigation keyboard operation.
+- Reduced-motion preference testing.
+- Form labels and native input validation.
+- Skip links and accessible navigation.
+- Print stylesheet behavior.
 
-- [ ] Project objective, assignment scope, and CyberShield overview.
-- [ ] Landing-page section screenshots and a short description of each section.
-- [ ] CSS token examples: color, typography, spacing, layout, motion, and responsive breakpoints.
-- [ ] Accessibility features and the manual keyboard/reduced-motion checks performed.
-- [ ] Responsive screenshots at mobile, tablet, and desktop sizes.
-- [ ] Actual Lighthouse reports and scores, or a note that audits are pending.
-- [ ] Authentication demo limitation and project conclusion.
+These checks represent manual browser testing and are not a formal WCAG conformance certification.
 
-### MP4 demo (4–6 minutes)
+## Lighthouse Testing Results
 
-- [ ] Show the landing page and navigate through its sections.
-- [ ] Demonstrate the mobile menu, pricing links, testimonial popovers, FAQ, and back-to-top control.
-- [ ] Resize the page to mobile, tablet, and desktop widths.
-- [ ] Show a keyboard-focus check and reduced-motion setting.
-- [ ] Open the login and signup pages and explain that authentication is not connected.
-- [ ] Run Lighthouse in Chrome and show the actual results; do not report unrun scores.
+Lighthouse audits were performed using Google Chrome DevTools on the deployed CyberShield website.
+
+Both Desktop and Mobile Lighthouse reports were generated and saved.
+
+### Desktop Lighthouse Results
+
+- Performance: [Insert Desktop Score]
+- Accessibility: [Insert Desktop Score]
+- Best Practices: [Insert Desktop Score]
+- SEO: [Insert Desktop Score]
+
+### Mobile Lighthouse Results
+
+- Performance: [Insert Mobile Score]
+- Accessibility: [Insert Mobile Score]
+- Best Practices: [Insert Mobile Score]
+- SEO: [Insert Mobile Score]
+
+**Testing Tool:** Google Chrome DevTools - Lighthouse
+
+**Tested Website:** https://ameerqasim615.github.io/CyberShield/
+
+The generated Lighthouse reports are retained as project testing evidence.
+
+## Deployment
+
+The CyberShield project is deployed using GitHub Pages.
+
+- Repository: https://github.com/ameerqasim615/CyberShield
+- Live Website: https://ameerqasim615.github.io/CyberShield/
+
+## Assignment Submission
+
+### PDF Documentation (4–5 Pages)
+
+The documentation covers:
+
+- Project introduction and objectives.
+- CSS architecture and design token system.
+- Fluid typography and responsive layouts.
+- Accessibility and manual testing.
+- Desktop and mobile Lighthouse results.
+- Website screenshots and conclusion.
+
+### MP4 Demo Video (4–6 Minutes)
+
+The demonstration covers:
+
+- Website introduction and main sections.
+- Responsive design across different screen sizes.
+- CSS-only mobile navigation.
+- Accessibility and keyboard testing.
+- Login and signup demonstration.
+- Lighthouse testing process and results.
+
+### Project ZIP
+
+The complete frontend project is provided in ZIP format, including HTML, CSS, and README files.
+
+## Conclusion
+
+CyberShield demonstrates the practical application of modern CSS architecture and design tokens in a responsive cybersecurity SaaS landing page.
+
+The project focuses on maintainable CSS, reusable design tokens, accessible interfaces, responsive layouts, fluid typography, animations, print styling, and Lighthouse testing.
+
+---
+
+**Project:** CyberShield
+
+**Assignment:** CSS Architecture and Design Tokens
+
+**Phase:** Phase 1 - Web Foundations and JavaScript Mastery
+
+**Developer:** Ameer Qasim
