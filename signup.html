@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Preview the CyberShield account creation page. This UI demonstration does not create accounts.">
+  <meta name="theme-color" content="#080d19">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzM4ZTg5YiIgZD0iTTEyIDEgMyA1djZjMCA1LjUgMy44IDEwLjEgOSAxMiA1LjItMS45IDktNi41IDktMTJWNWwtOS00WiIvPjxwYXRoIGZpbGw9IiMwODBkMTkiIGQ9Im0xMC41IDE1LjUtMy0zIDEuNC0xLjQgMS42IDEuNiA0LjYtNC42IDEuNCAxLjQtNiA2WiIvPjwvc3ZnPg==">
+  <link rel="stylesheet" href="style.css">
+  <title>Create Account | CyberShield</title>
+</head>
+<body class="auth-page">
+  <a class="skip-link" href="#auth-main">Skip to sign-up form</a>
+
+  <header class="auth-header">
+    <a class="auth-brand" href="index.html" aria-label="CyberShield home">
+      <span class="auth-brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          <path d="m9 12 2 2 4-4"></path>
+        </svg>
+      </span>
+      <span>Cyber<span>Shield</span></span>
+    </a>
+    <a class="auth-back-link" href="index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m3 10 9-7 9 7"></path>
+        <path d="M5 9v12h14V9"></path>
+        <path d="M9 21v-7h6v7"></path>
+      </svg>
+      <span>Home</span>
+    </a>
+  </header>
+
+  <main class="auth-main" id="auth-main">
+    <section class="auth-card" aria-labelledby="auth-title">
+      <span class="auth-eyebrow">GET STARTED</span>
+      <h1 id="auth-title">Create your account</h1>
+      <p class="auth-description">Set up your CyberShield workspace and strengthen your security posture.</p>
+      <p class="auth-demo-note" id="auth-demo-note">UI demo only. Account creation is not connected, and credentials cannot be submitted.</p>
+
+      <form class="auth-form" method="post" autocomplete="on">
+        <div class="auth-field">
+          <label for="signup-name">Full name</label>
+          <input class="auth-input" id="signup-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="auth-field">
+          <label for="signup-email">Email</label>
+          <input class="auth-input" id="signup-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="auth-field">
+          <label for="signup-password">Create password</label>
+          <input class="auth-input" id="signup-password" name="password" type="password" autocomplete="new-password" required>
+        </div>
+        <button class="auth-submit" type="submit" disabled aria-describedby="auth-demo-note">Create account</button>
+      </form>
+
+      <p class="auth-switch">Already have an account? <a href="login.html">Sign in</a></p>
+    </section>
+  </main>
+
+  <footer class="auth-footer">
+    <span>© 2026 CyberShield. Designed by Ameer Qasim.</span>
+    <a href="index.html#faq">Security FAQ</a>
+  </footer>
+</body>
+</html>
